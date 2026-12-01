@@ -1,10 +1,6 @@
 Today's date: Dec 1
 **************** SCHEDULE FOR Vprop ACCOUNT :- ****************
-Exception while fetching Vprop schedule: Expected condition failed: waiting for visibility of element located by By.xpath: .//input[@name='email'] (tried for 30 second(s) with 500 milliseconds interval)
-Build info: version: '4.11.0', revision: '040bc5406b'
-System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '17.0.21.1'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.36, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:41365}, goog:processID: 2665, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:41365/devtoo..., se:cdpVersion: 158.0.8127.36, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 35e6324de79790df354f2df4bc150857
+01 Dec 2026 01:00 PM ==> Unknown
+02 Dec 2026 02:00 PM ==> Unknown
 -----------------------------------
-Updated at (IST): 01-Dec-2026 07:02:12 PM
+Updated at (IST): 01-Dec-2026 07:32:12 PM
